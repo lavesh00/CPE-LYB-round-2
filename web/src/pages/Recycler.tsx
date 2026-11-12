@@ -3,6 +3,7 @@ import { Inbox, PackageOpen, QrCode, Recycle, ScanLine } from 'lucide-react';
 import { FormEvent, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { ResinChip } from '../components/domain';
+import { StageBar } from '../components/RecyclingPanel';
 import { Badge, Button, Card, CardHeader, EmptyState, ErrorState, Field, Input, LoadingBlock, PageHeader, SampleTag, StatTile, Table, Td, Th } from '../components/ui';
 import { api } from '../lib/api';
 import { useAuth } from '../lib/auth';
@@ -22,6 +23,9 @@ function BatchCards({ rows, empty }: { rows: BatchSummary[]; empty: string }) {
               <div className="num font-medium">{b.code}</div>
               <div className="text-[12px] text-muted">
                 from {b.collector?.orgName} · {b.listingCount} pickup{b.listingCount === 1 ? '' : 's'}
+              </div>
+              <div className="mt-1.5">
+                <StageBar status={b.status} />
               </div>
             </div>
             <div className="num text-[18px]">{kg(b.status === 'RECEIVED' ? b.acceptedKg : b.totalKg)}</div>

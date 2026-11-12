@@ -4,6 +4,7 @@ import { FormEvent, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { EventTimeline, MatchList, ResinChip } from '../components/domain';
 import { QrLabel } from '../components/QrLabel';
+import { RecyclingPanel } from '../components/RecyclingPanel';
 import {
   Badge,
   Button,
@@ -205,6 +206,7 @@ export function BatchDetailPage() {
 
       <div className="grid lg:grid-cols-[1fr_400px] gap-5 items-start">
         <div className="space-y-5 min-w-0">
+          {b.status !== 'OPEN' && <RecyclingPanel b={b} />}
           {canDispatch && (
             <Card>
               <CardHeader title="Choose a recycler" subtitle="Only recyclers that accept this type, are in range, have capacity and whose minimum lot this batch meets." />
