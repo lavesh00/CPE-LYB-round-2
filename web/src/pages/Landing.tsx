@@ -2,6 +2,7 @@ import { ArrowRight, Camera, FileClock, Gift, Leaf, QrCode, ScanSearch, ShieldCh
 import { Link } from 'react-router-dom';
 import { Brand } from '../components/Layout';
 import { ResinMark } from '../components/domain';
+import { PageProgress, Reveal, ScrollRecycle } from '../components/ScrollRecycle';
 import { PLASTIC_TYPES } from '../lib/types';
 
 const TEAM = ['Lavesh Anil Patil', 'Manish Mahendra Patil'];
@@ -26,6 +27,7 @@ const DEMO_USERS = [
 export function LandingPage() {
   return (
     <div className="min-h-screen bg-bg text-ink">
+      <PageProgress />
       <header className="bg-rail">
         <div className="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
           <Brand light />
@@ -69,8 +71,8 @@ export function LandingPage() {
             {PLASTIC_TYPES.map((t, i) => (
               <div
                 key={t}
-                className="absolute rounded-lg bg-white/[0.06] border border-white/10 backdrop-blur-[1px] p-3"
-                style={{ left: `${[8, 52, 28, 70, 4, 48, 72][i]}%`, top: `${[2, 6, 36, 44, 66, 74, 84][i]}%`, transform: `rotate(${[-6, 5, -3, 7, 4, -5, 2][i]}deg)` }}
+                className="absolute rounded-lg bg-white/[0.06] border border-white/10 backdrop-blur-[1px] p-3 float-slow"
+                style={{ animationDelay: `${-i * 0.9}s`, animationDuration: `${6 + (i % 3)}s`, left: `${[8, 52, 28, 70, 4, 48, 72][i]}%`, top: `${[2, 6, 36, 44, 66, 74, 84][i]}%`, transform: `rotate(${[-6, 5, -3, 7, 4, -5, 2][i]}deg)` }}
               >
                 <ResinMark type={t} size={[64, 48, 72, 52, 56, 60, 44][i]} />
               </div>
@@ -105,12 +107,19 @@ export function LandingPage() {
         </div>
       </section>
 
+      <div className="mt-16">
+        <ScrollRecycle />
+      </div>
+
       <section className="max-w-6xl mx-auto px-5 py-16" id="how">
-        <p className="label-caps">What the brief asked for</p>
-        <h2 className="text-[30px] font-semibold tracking-tight mt-2">All five expectations, plus both bonus items</h2>
+        <Reveal>
+          <p className="label-caps">What the brief asked for</p>
+          <h2 className="text-[30px] font-semibold tracking-tight mt-2">All five expectations, plus both bonus items</h2>
+        </Reveal>
         <div className="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {EXPECTATIONS.map((e) => (
-            <article key={e.n} className="bg-surface border border-line rounded-lg p-5 shadow-card">
+          {EXPECTATIONS.map((e, i) => (
+            <Reveal key={e.n} delay={(i % 3) * 90}>
+            <article className="bg-surface border border-line rounded-lg p-5 shadow-card h-full">
               <div className="flex items-center gap-3">
                 <span className="h-9 w-9 rounded bg-accent-soft text-accent-strong grid place-items-center">{e.icon}</span>
                 <span className="num text-[12px] text-muted">Expectation {e.n}</span>
@@ -118,8 +127,10 @@ export function LandingPage() {
               <h3 className="mt-3 font-semibold text-[16px]">{e.title}</h3>
               <p className="mt-1.5 text-[14px] text-ink2 leading-relaxed">{e.body}</p>
             </article>
+            </Reveal>
           ))}
-          <article className="bg-rail text-rail-ink border border-rail rounded-lg p-5">
+          <Reveal delay={180}>
+          <article className="bg-rail text-rail-ink border border-rail rounded-lg p-5 h-full">
             <div className="flex items-center gap-3">
               <span className="h-9 w-9 rounded bg-white/10 text-[#7fd1a3] grid place-items-center">
                 <Gift className="h-5 w-5" />
@@ -134,6 +145,7 @@ export function LandingPage() {
               <QrCode className="h-3.5 w-3.5" /> Scan to trace
             </p>
           </article>
+          </Reveal>
         </div>
       </section>
 
@@ -147,7 +159,7 @@ export function LandingPage() {
           </p>
           <ol className="mt-8 grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3">
             {FLOW.map((f, i) => (
-              <li key={f} className="relative rounded-lg border border-line bg-bg px-3 py-4">
+              <li key={f} className="relative rounded-lg border border-line bg-bg px-3 py-4 hover:-translate-y-1 hover:border-accent transition-transform duration-200">
                 <span className="num text-[11px] text-accent-strong">0{i + 1}</span>
                 <p className="mt-1 text-[14px] font-medium leading-snug">{f}</p>
               </li>
