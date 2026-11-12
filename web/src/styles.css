@@ -1,0 +1,167 @@
+@import '@fontsource/ibm-plex-sans/400.css';
+@import '@fontsource/ibm-plex-sans/500.css';
+@import '@fontsource/ibm-plex-sans/600.css';
+@import '@fontsource/ibm-plex-sans/700.css';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+@import 'leaflet/dist/leaflet.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * CPE design tokens. "Bale tag" identity: warm paper surfaces, forest-ink text,
+ * one recycled green for action, amber for "needs review", brick for exceptions.
+ * Values are RGB triplets so Tailwind can apply opacity.
+ */
+:root {
+  --bg: 244 241 233;
+  --surface: 255 253 248;
+  --sunken: 236 232 221;
+  --ink: 16 35 28;
+  --ink-2: 50 68 60;
+  --muted: 96 110 102;
+  --line: 219 212 197;
+  --accent: 30 118 74;
+  --accent-strong: 20 92 57;
+  --accent-soft: 222 238 226;
+  --amber: 156 98 14;
+  --amber-soft: 250 237 207;
+  --danger: 172 54 40;
+  --danger-soft: 248 226 221;
+  --info: 40 88 134;
+  --info-soft: 224 235 246;
+  --rail: 16 35 28;
+  --rail-ink: 214 228 219;
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --bg: 12 19 16;
+  --surface: 19 29 25;
+  --sunken: 26 38 33;
+  --ink: 230 237 232;
+  --ink-2: 194 206 199;
+  --muted: 140 156 147;
+  --line: 45 60 53;
+  --accent: 88 184 132;
+  --accent-strong: 120 206 158;
+  --accent-soft: 24 52 38;
+  --amber: 226 172 82;
+  --amber-soft: 54 41 18;
+  --danger: 236 120 104;
+  --danger-soft: 62 28 24;
+  --info: 126 172 220;
+  --info-soft: 22 37 54;
+  --rail: 9 15 13;
+  --rail-ink: 196 214 204;
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: rgb(var(--bg));
+  color: rgb(var(--ink));
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.num {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+.label-caps {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgb(var(--muted));
+}
+
+/* Ticket edge used on the QR label and batch cards */
+.ticket {
+  background:
+    radial-gradient(circle at 0 50%, rgb(var(--bg)) 7px, transparent 7.5px) left / 14px 100% no-repeat,
+    radial-gradient(circle at 100% 50%, rgb(var(--bg)) 7px, transparent 7.5px) right / 14px 100% no-repeat,
+    rgb(var(--surface));
+}
+
+:focus-visible {
+  outline: 2px solid rgb(var(--accent));
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, rgb(var(--sunken)) 0%, rgb(var(--line) / 0.6) 50%, rgb(var(--sunken)) 100%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+.fade-in {
+  animation: fadein 180ms ease-out;
+}
+@keyframes fadein {
+  from { opacity: 0; transform: translateY(2px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Leaflet needs its own image sizing. Tailwind's reset (max-width:100%) squashes map tiles. */
+.leaflet-container {
+  font-family: inherit;
+  background: rgb(var(--sunken));
+  z-index: 0;
+}
+.leaflet-container img,
+.leaflet-container .leaflet-tile,
+.leaflet-container .leaflet-marker-icon,
+.leaflet-container .leaflet-marker-shadow {
+  max-width: none !important;
+  max-height: none !important;
+}
+.leaflet-container .leaflet-tile {
+  width: 256px;
+  height: 256px;
+}
+.tiles-dark {
+  filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.9) saturate(0.7);
+}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: rgb(var(--surface));
+  color: rgb(var(--ink));
+}
+.leaflet-tooltip {
+  background: rgb(var(--surface));
+  color: rgb(var(--ink));
+  border: 1px solid rgb(var(--line));
+  font-weight: 600;
+}
+
+dialog::backdrop {
+  background: rgb(10 18 15 / 0.45);
+}
+
+@media print {
+  body * { visibility: hidden; }
+  .print-area, .print-area * { visibility: visible; }
+  .print-area { position: absolute; left: 0; top: 0; }
+}
