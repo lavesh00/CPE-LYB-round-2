@@ -1,9 +1,10 @@
 import { useQuery } from '@tanstack/react-query';
-import { Inbox, PackageOpen, QrCode, Recycle, ScanLine } from 'lucide-react';
+import { Inbox, PackageOpen, QrCode, Recycle, ScanLine, ScanQrCode } from 'lucide-react';
 import { FormEvent, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { ResinChip } from '../components/domain';
 import { StageBar } from '../components/RecyclingPanel';
+import { QrScanner } from '../components/QrScanner';
 import { Badge, Button, Card, CardHeader, EmptyState, ErrorState, Field, Input, LoadingBlock, PageHeader, SampleTag, StatTile, Table, Td, Th } from '../components/ui';
 import { api } from '../lib/api';
 import { useAuth } from '../lib/auth';
@@ -51,10 +52,12 @@ export function RecyclerIntake() {
   const processing = rows.filter((b) => b.status === 'RECEIVED');
   const done = rows.filter((b) => ['RECYCLED', 'REJECTED'].includes(b.status));
 
-  const lookup = async (e: FormEvent) => {
-    e.preventDefault();
+  const [scanning, setScanning] = useState(false);
+
+  /** Accepts a QR link, a raw token or a printed batch code and opens that batch. */
+  const openCode = async (raw: string) => {
     setErr(null);
-    const v = code.trim();
+    const v = raw.trim();
     const token = v.includes('/trace/') ? v.split('/trace/')[1].split(/[?#]/)[0] : v;
     if (!token) return;
     setBusy(true);
@@ -67,6 +70,10 @@ export function RecyclerIntake() {
       setBusy(false);
     }
   };
+  const lookup = (e: FormEvent) => {
+    e.preventDefault();
+    void openCode(code);
+  };
 
   return (
     <div className="fade-in space-y-5">
@@ -78,7 +85,7 @@ export function RecyclerIntake() {
         <StatTile label="Rejected" value={done.filter((b) => b.status === 'REJECTED').length} sub="batches" />
       </div>
       <Card>
-        <CardHeader title="Scan or enter a batch label" subtitle="Paste the QR link, the token, or the batch code printed on the label." />
+        <CardHeader title="Scan or enter a batch label" subtitle="Scan the QR label with your camera, or paste the QR link, the token, or the batch code printed on it." />
         <form onSubmit={lookup} className="p-5 flex flex-col sm:flex-row gap-3 items-start sm:items-end">
           <div className="flex-1 w-full">
             <Field label="Batch code or QR link" htmlFor="code" error={err}>
@@ -88,7 +95,18 @@ export function RecyclerIntake() {
           <Button type="submit" loading={busy} icon={<ScanLine className="h-4 w-4" />}>
             Open batch
           </Button>
+          <Button type="button" variant="secondary" icon={<ScanQrCode className="h-4 w-4" />} onClick={() => setScanning(true)}>
+            Scan QR label
+          </Button>
         </form>
+        <QrScanner
+          open={scanning}
+          onClose={() => setScanning(false)}
+          onScan={(t) => {
+            setCode(t);
+            void openCode(t);
+          }}
+        />
       </Card>
       {q.isLoading ? (
         <LoadingBlock rows={6} />

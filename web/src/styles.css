@@ -118,6 +118,13 @@ body {
 }
 
 /* Recycling animation helpers */
+.scan-line {
+  top: 8%;
+  animation: scanline 1.8s ease-in-out infinite alternate;
+}
+@keyframes scanline {
+  to { top: 90%; }
+}
 .belt-run {
   animation: belt 0.9s linear infinite;
 }

@@ -16,7 +16,7 @@ Core idea: **Claim → Verify → Credit**. The AI type and the generator's weig
 | Match by type, quantity, location | Explainable 0–100 score with exclusion reasons; recycler minimum lot and pooling |
 | Schedule pickups, track to recycled | Accept → schedule → weigh → QR batch → dispatch → intake → recycled, with audit trail |
 | Impact dashboard with CO₂ estimate | Admin → Impact (by type, area, month; filters; CO₂ table with sources) |
-| Bonus: rewards, QR custody | Points on verified kg only; public `/trace/<token>` page |
+| Bonus: rewards, QR custody | Points on verified kg only; public `/trace/<token>` page. Recyclers scan the batch QR with the camera (or a photo of it) to open the batch |
 
 ## Run it (one machine, no Docker)
 
