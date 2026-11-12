@@ -1,0 +1,20 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "at": "2026-11-12T15:52:35.584Z",
+  "latencyMs": 7570,
+  "result": {
+    "plastic_type": "OTHER",
+    "confidence": 0.95,
+    "visual_observations": [
+      "flexible multi-layer film packaging",
+      "silver metallic interior lining",
+      "printed colorful exterior layer",
+      "residual crumbs and seasoning visible inside"
+    ],
+    "classification_reason": "The item is an open snack or chips packet made of a multi-layer laminated plastic film with a metallic lining, which falls under resin code 7 OTHER.",
+    "mixed_materials": true,
+    "contamination_visible": true,
+    "review_required": false
+  }
+}

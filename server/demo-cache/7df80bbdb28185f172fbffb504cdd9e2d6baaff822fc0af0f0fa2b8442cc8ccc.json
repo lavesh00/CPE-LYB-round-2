@@ -1,0 +1,20 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite-preview",
+  "at": "2026-11-12T15:56:25.680Z",
+  "latencyMs": 36562,
+  "result": {
+    "plastic_type": "OTHER",
+    "confidence": 0.5,
+    "visual_observations": [
+      "Stacked sheets of multi-coloured foam material",
+      "Porous, cellular texture characteristic of expanded polymers",
+      "No visible resin identification codes",
+      "Uniform thickness and rounded corners"
+    ],
+    "classification_reason": "The material appears to be EVA (Ethylene-vinyl acetate) foam, which is commonly used in craft and exercise mats. Since EVA is not one of the standard recycling categories and often contains additives or cross-linking agents, it is classified as OTHER.",
+    "mixed_materials": false,
+    "contamination_visible": false,
+    "review_required": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "at": "2026-11-12T15:57:06.848Z",
+  "latencyMs": 4507,
+  "result": {
+    "plastic_type": "PVC",
+    "confidence": 0.85,
+    "visual_observations": [
+      "Rigid transparent blister packs containing pills",
+      "Orange and red colored plastic sheets",
+      "Formed pockets for individual pills"
+    ],
+    "classification_reason": "The items are pharmaceutical blister packs, which are typically manufactured from PVC.",
+    "mixed_materials": true,
+    "contamination_visible": false,
+    "review_required": false
+  }
+}

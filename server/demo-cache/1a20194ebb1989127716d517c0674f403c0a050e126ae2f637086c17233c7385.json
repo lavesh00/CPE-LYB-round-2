@@ -1,0 +1,19 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "at": "2026-11-12T15:54:15.022Z",
+  "latencyMs": 8153,
+  "result": {
+    "plastic_type": "PET",
+    "confidence": 0.85,
+    "visual_observations": [
+      "Rigid clear and transparent bottles",
+      "Contains liquid in one bottle",
+      "Features dispensing pump mechanisms with caps"
+    ],
+    "classification_reason": "Clear rigid bottles of this type are typically made of PET (resin 1).",
+    "mixed_materials": true,
+    "contamination_visible": true,
+    "review_required": false
+  }
+}

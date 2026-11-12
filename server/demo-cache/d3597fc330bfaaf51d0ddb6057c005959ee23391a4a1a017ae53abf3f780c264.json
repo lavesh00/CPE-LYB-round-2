@@ -1,0 +1,19 @@
+{
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "at": "2026-11-12T15:51:48.589Z",
+  "latencyMs": 15004,
+  "result": {
+    "plastic_type": "PET",
+    "confidence": 0.85,
+    "visual_observations": [
+      "Clear transparent rigid plastic bottles",
+      "Visible bottle shapes with threaded necks",
+      "Assorted plastic debris mixed on dirt and sand"
+    ],
+    "classification_reason": "The dominant items are clear rigid plastic bottles which are typical of PET packaging.",
+    "mixed_materials": true,
+    "contamination_visible": true,
+    "review_required": false
+  }
+}

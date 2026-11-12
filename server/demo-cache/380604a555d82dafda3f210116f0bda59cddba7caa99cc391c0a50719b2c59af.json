@@ -1,0 +1,19 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "at": "2026-11-12T15:50:17.251Z",
+  "latencyMs": 2093,
+  "result": {
+    "plastic_type": "HDPE",
+    "confidence": 0.85,
+    "visual_observations": [
+      "Two opaque white rigid pump bottles",
+      "Smooth and solid surface without transparency",
+      "Fitted with pump dispensers and metallic collars"
+    ],
+    "classification_reason": "The opaque, rigid white bottles are characteristic of HDPE commonly used for cosmetic and personal care packaging.",
+    "mixed_materials": true,
+    "contamination_visible": false,
+    "review_required": false
+  }
+}

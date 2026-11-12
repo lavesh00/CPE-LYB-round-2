@@ -1,0 +1,19 @@
+{
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "at": "2026-11-12T15:52:11.431Z",
+  "latencyMs": 16821,
+  "result": {
+    "plastic_type": "OTHER",
+    "confidence": 0.95,
+    "visual_observations": [
+      "Flexible packaging film",
+      "Printed multi-layer snack wrapper",
+      "Metallic interior appearance characteristic of chips packets"
+    ],
+    "classification_reason": "Chips packets and multi-layer flexible laminates are classified as OTHER plastic packaging.",
+    "mixed_materials": true,
+    "contamination_visible": false,
+    "review_required": false
+  }
+}

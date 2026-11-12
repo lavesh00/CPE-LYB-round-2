@@ -1,0 +1,19 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "at": "2026-11-12T15:51:00.261Z",
+  "latencyMs": 36945,
+  "result": {
+    "plastic_type": "LDPE",
+    "confidence": 0.82,
+    "visual_observations": [
+      "Multiple flexible film carry bags in various colors including yellow, blue, white, and black",
+      "Thin crinkled plastic film texture with integrated handles",
+      "Post-consumer crumpled condition"
+    ],
+    "classification_reason": "The items are flexible plastic shopping/carry bags, which typically fall under resin code 4 (LDPE).",
+    "mixed_materials": false,
+    "contamination_visible": false,
+    "review_required": false
+  }
+}

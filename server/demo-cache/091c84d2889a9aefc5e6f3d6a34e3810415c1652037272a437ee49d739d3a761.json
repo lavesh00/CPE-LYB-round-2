@@ -1,0 +1,19 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "at": "2026-11-12T15:55:05.102Z",
+  "latencyMs": 11059,
+  "result": {
+    "plastic_type": "PP",
+    "confidence": 0.9,
+    "visual_observations": [
+      "Woven texture forming a sack shape",
+      "Opaque white colour",
+      "Stiff and fibrous polymer structure"
+    ],
+    "classification_reason": "The distinct woven plastic tape construction is characteristic of woven sacks, which are typically made from polypropylene (PP).",
+    "mixed_materials": false,
+    "contamination_visible": false,
+    "review_required": false
+  }
+}

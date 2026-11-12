@@ -1,0 +1,20 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "at": "2026-11-12T15:53:20.539Z",
+  "latencyMs": 38931,
+  "result": {
+    "plastic_type": "PET",
+    "confidence": 0.95,
+    "visual_observations": [
+      "Large pile of clear rigid beverage bottles",
+      "Bottles are transparent and glossy",
+      "Variety of shapes typical of single-use water and soda bottles",
+      "Paper and plastic film labels attached to various containers"
+    ],
+    "classification_reason": "The visible items are predominantly clear, rigid plastic beverage bottles, which are standard post-consumer PET packaging.",
+    "mixed_materials": true,
+    "contamination_visible": false,
+    "review_required": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "at": "2026-11-12T15:50:09.035Z",
+  "latencyMs": 46068,
+  "result": {
+    "plastic_type": "HDPE",
+    "confidence": 0.95,
+    "visual_observations": [
+      "Large translucent white rigid jugs with built-in handles",
+      "Semi-opaque plastic material typical of milk or water containers",
+      "Twine tied around the handles",
+      "Paper labels partially visible on the containers"
+    ],
+    "classification_reason": "The items are standard translucent white rigid gallon jugs, which are characteristic of HDPE material commonly used for milk and water containers.",
+    "mixed_materials": true,
+    "contamination_visible": false,
+    "review_required": false
+  }
+}

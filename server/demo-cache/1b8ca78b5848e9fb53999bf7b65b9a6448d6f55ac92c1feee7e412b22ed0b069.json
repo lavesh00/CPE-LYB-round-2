@@ -1,0 +1,19 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "at": "2026-11-12T15:54:32.436Z",
+  "latencyMs": 11363,
+  "result": {
+    "plastic_type": "PP",
+    "confidence": 0.85,
+    "visual_observations": [
+      "Rigid black bases and transparent lids",
+      "Label marking indicates 'Microwave Safe'",
+      "Common takeout food containers design"
+    ],
+    "classification_reason": "These rigid black containers with clear lids designed for microwave use are typically manufactured from polypropylene (PP).",
+    "mixed_materials": false,
+    "contamination_visible": false,
+    "review_required": false
+  }
+}

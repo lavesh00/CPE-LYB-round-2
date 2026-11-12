@@ -1,0 +1,20 @@
+{
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "at": "2026-11-12T15:55:43.087Z",
+  "latencyMs": 15148,
+  "result": {
+    "plastic_type": "PS",
+    "confidence": 0.85,
+    "visual_observations": [
+      "rigid foam board",
+      "light blue color",
+      "diamond pattern surface texture",
+      "uniform cellular structure visible at the edge"
+    ],
+    "classification_reason": "The rigid, closed-cell foam board structure with a distinctive extruded surface pattern is characteristic of extruded polystyrene (XPS) foam insulation.",
+    "mixed_materials": false,
+    "contamination_visible": false,
+    "review_required": false
+  }
+}

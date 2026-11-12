@@ -1,0 +1,20 @@
+{
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "at": "2026-11-12T15:54:00.837Z",
+  "latencyMs": 34277,
+  "result": {
+    "plastic_type": "PET",
+    "confidence": 0.9,
+    "visual_observations": [
+      "Clear rigid beverage bottles containing liquid",
+      "Bottles feature threaded necks with plastic caps",
+      "Paper labels attached to the bottle bodies",
+      "Contained inside a larger red rigid container"
+    ],
+    "classification_reason": "The clear rigid beverage bottles are characteristic of PET commonly used for soft drinks and iced tea.",
+    "mixed_materials": true,
+    "contamination_visible": true,
+    "review_required": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "at": "2026-11-12T15:56:56.299Z",
+  "latencyMs": 24572,
+  "result": {
+    "plastic_type": "PVC",
+    "confidence": 0.85,
+    "visual_observations": [
+      "Silver blister packs with formed bubble cavities for pills",
+      "Contains resin identification code 3 inside a recycling triangle visible on the foil backing",
+      "Printed text and text markings on the surface",
+      "Combination of plastic and metal foil layers"
+    ],
+    "classification_reason": "The visible resin code 3 and typical thermoformed blister pack structure indicate that these are PVC pharmaceutical blister packs.",
+    "mixed_materials": true,
+    "contamination_visible": false,
+    "review_required": true
+  }
+}

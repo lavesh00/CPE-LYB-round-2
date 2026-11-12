@@ -1,0 +1,20 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "at": "2026-11-12T15:54:48.003Z",
+  "latencyMs": 9542,
+  "result": {
+    "plastic_type": "PP",
+    "confidence": 0.85,
+    "visual_observations": [
+      "Rigid square container shape with a wide top rim",
+      "Semi-transparent translucent appearance",
+      "Smooth matte plastic texture",
+      "No visible resin identification code"
+    ],
+    "classification_reason": "The semi-translucent, rigid construction of this food container is typical of polypropylene (PP) tubs commonly used for food storage and packaging.",
+    "mixed_materials": false,
+    "contamination_visible": false,
+    "review_required": false
+  }
+}

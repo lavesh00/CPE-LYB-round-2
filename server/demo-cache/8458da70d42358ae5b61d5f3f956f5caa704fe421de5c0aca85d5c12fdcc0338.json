@@ -1,0 +1,20 @@
+{
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "at": "2026-11-12T15:57:33.465Z",
+  "latencyMs": 20519,
+  "result": {
+    "plastic_type": "PVC",
+    "confidence": 0.95,
+    "visual_observations": [
+      "Rigid grey plastic pipes and fittings of various shapes",
+      "Printed text on pipes explicitly states uPVC PIPE",
+      "Solid opaque grey color with smooth rigid structure",
+      "Threaded and socketed fittings designed for plumbing"
+    ],
+    "classification_reason": "The items are clearly identified as uPVC pipes and fittings by both their rigid shape and explicit text markings on the products.",
+    "mixed_materials": false,
+    "contamination_visible": false,
+    "review_required": false
+  }
+}

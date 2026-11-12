@@ -1,0 +1,19 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "at": "2026-11-12T15:52:21.959Z",
+  "latencyMs": 4505,
+  "result": {
+    "plastic_type": "OTHER",
+    "confidence": 0.9,
+    "visual_observations": [
+      "Flexible small sachet packaging",
+      "Printed multi-colored plastic film with text and graphics",
+      "Metallic or laminated appearance typical of food and tobacco pouches"
+    ],
+    "classification_reason": "This is a flexible multi-layer pouch used for pan masala, which consists of mixed laminates and plastic films categorized as OTHER.",
+    "mixed_materials": true,
+    "contamination_visible": false,
+    "review_required": false
+  }
+}

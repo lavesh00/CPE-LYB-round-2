@@ -1,0 +1,19 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "at": "2026-11-12T15:58:36.547Z",
+  "latencyMs": 57061,
+  "result": {
+    "plastic_type": "PVC",
+    "confidence": 0.99,
+    "visual_observations": [
+      "Rigid cylindrical pipes",
+      "Off-white colour with smooth matte finish",
+      "Printed text explicitly mentions uPVC"
+    ],
+    "classification_reason": "The visible text on the pipes clearly states uPVC, which corresponds to PVC.",
+    "mixed_materials": false,
+    "contamination_visible": false,
+    "review_required": false
+  }
+}

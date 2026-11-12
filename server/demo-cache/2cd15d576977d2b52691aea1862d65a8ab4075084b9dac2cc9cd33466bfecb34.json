@@ -1,0 +1,20 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite-preview",
+  "at": "2026-11-12T15:51:27.543Z",
+  "latencyMs": 9480,
+  "result": {
+    "plastic_type": "LDPE",
+    "confidence": 0.85,
+    "visual_observations": [
+      "Transparent thin film",
+      "Highly flexible and stretchable",
+      "Used for food wrapping",
+      "No visible resin identification code"
+    ],
+    "classification_reason": "The material is a thin, transparent, and highly flexible plastic film commonly used for food cling wrap, which is typically made from LDPE.",
+    "mixed_materials": false,
+    "contamination_visible": true,
+    "review_required": false
+  }
+}
