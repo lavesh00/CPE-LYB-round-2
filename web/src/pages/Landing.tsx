@@ -187,8 +187,7 @@ export function LandingPage() {
             company; all organisations, people and data shown are fictional.
           </p>
           <p>
-            Generative AI declaration: Google Gemini Vision suggests plastic types from photos. Claude (Anthropic) assisted with development; the team
-            reviewed and can explain all of it.
+            Use of generative AI: Claude was used to pressure-test our reasoning and help in building the prototype. Our team made every technical assumption and owns the decision. All plant figures are fictional, as set in the challenge brief. In the product, Google Gemini Vision suggests the plastic type from a photo; people and fixed rules make every decision.
           </p>
         </div>
       </footer>

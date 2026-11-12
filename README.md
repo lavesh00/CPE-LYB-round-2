@@ -111,8 +111,9 @@ Behind a reverse proxy set `TRUST_PROXY=1` so rate limits use the real client ad
 
 ## Generative AI declaration
 
-- **In the product:** Google Gemini Vision suggests the plastic type from a photo. Matching, status changes, weights, rewards and CO₂ are deterministic rules, not AI.
-- **In development:** Claude (Anthropic) assisted with code, design and documentation. The team reviewed, ran and can explain every part.
+Use of generative AI: Claude was used to pressure-test our reasoning and help in building the prototype. Our team made every technical assumption and owns the decision. All plant figures are fictional, as set in the challenge brief.
+
+In the product, Google Gemini Vision suggests the plastic type from a photo. Matching, status changes, weights, rewards and CO₂ are deterministic rules, not AI.
 
 ## Known limitations
 
